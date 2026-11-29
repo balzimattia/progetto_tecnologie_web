@@ -1,0 +1,12 @@
+.dropdown-menu {
+    overflow-y: auto;
+    max-height: 200px
+}
+
+.dropdown-divider {
+    margin: 0;
+}
+
+.dropdown-toggle {
+    overflow-y: auto;
+}

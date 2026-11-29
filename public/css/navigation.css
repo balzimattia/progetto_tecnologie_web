@@ -1,0 +1,27 @@
+/* Menu laterale nascosto */
+.side-menu {
+    position: fixed;
+    top: 72px;
+    right: 0;
+    bottom: 0;
+    width: 300px;
+    background: white;
+    z-index: 100;
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+    border-left: 2px solid #ccc;
+    box-shadow: -2px 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+/* quando si apre */
+.side-menu.open {
+    transform: translateX(0);
+}
+
+.nav-link:hover {
+    color: green;
+}
