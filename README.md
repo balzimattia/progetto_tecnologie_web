@@ -19,8 +19,6 @@ The repository contains the Laravel source code, including the application logic
 - **CSS**
 - **JavaScript**
 - **Blade**
-- **Tailwind CSS**
-- **Vite**
 
 ## Project Structure
 
