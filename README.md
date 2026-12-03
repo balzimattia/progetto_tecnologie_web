@@ -47,6 +47,12 @@ As a result:
 - Some server-side operations, including file management, relied on the original hosting environment.
 - Additional configuration, code changes and a new database setup may be required to run the application locally.
 
+## Project Documentation
+
+The project documentation is available in Italian:
+
+[View Project Documentation (PDF)](docs/documentazione_tweb)
+
 The source code is preserved in this repository for reference and to showcase the work carried out during development. The project has not been fully adapted or tested against a replacement environment.
 
 ## Academic Context
