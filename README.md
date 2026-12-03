@@ -51,7 +51,7 @@ As a result:
 
 The project documentation is available in Italian:
 
-[View Project Documentation (PDF)](docs/documentazione_tweb)
+[View Project Documentation (PDF)](docs/documentazione_tweb.pdf)
 
 The source code is preserved in this repository for reference and to showcase the work carried out during development. The project has not been fully adapted or tested against a replacement environment.
 
